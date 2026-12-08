@@ -6,9 +6,9 @@ export default `
   Vic, 10/27,
   Terry, 11/3
   Kevin, 11/10
+  Christian, 12/8
   Lans, 8/11
   Sills, 8/18
-  Christian, 8/25
   Rick, 9/1
   Mac, 9/8
   Sky, 9/15
