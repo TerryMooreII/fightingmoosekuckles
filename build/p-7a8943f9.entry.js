@@ -1,0 +1,2 @@
+import{r as t,g as r}from"./p-ee0dd704.js";import{A as s}from"./p-1ff8e2be.js";const e=(t,r)=>{if(t.charAt(0)=="/"&&r.charAt(r.length-1)=="/"){return r.slice(0,r.length-1)+t}return r+t};const i=class{constructor(r){t(this,r)}componentWillLoad(){if(this.history&&this.root&&this.url){return this.history.replace(e(this.url,this.root))}}get el(){return r(this)}};s.injectProps(i,["history","root"]);export{i as stencil_router_redirect};
+//# sourceMappingURL=p-7a8943f9.entry.js.map

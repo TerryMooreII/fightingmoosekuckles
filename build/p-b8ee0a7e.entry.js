@@ -1,0 +1,2 @@
+import{r as t,g as s}from"./p-ee0dd704.js";const e=class{constructor(s){t(this,s);this.context={};this.renderer=()=>null}connectedCallback(){if(this.subscribe!=null){this.unsubscribe=this.subscribe(this.el,"context")}}disconnectedCallback(){if(this.unsubscribe!=null){this.unsubscribe()}}render(){return this.renderer(Object.assign({},this.context))}get el(){return s(this)}};export{e as context_consumer};
+//# sourceMappingURL=p-b8ee0a7e.entry.js.map
